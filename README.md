@@ -4,8 +4,6 @@ Production-ready LangGraph implementation for intelligent travel planning with m
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 
-![License](https://img.shields.io/badge/license-MIT-green)
-
 ![LangGraph](https://img.shields.io/badge/LangGraph-0.2%2B-orange)
 
 ## 🎬 Demo
